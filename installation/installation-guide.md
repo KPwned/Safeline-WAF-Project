@@ -44,7 +44,7 @@ Configure and start services automatically
 After installation, open your browser:
 
 ```bash
-https://<your-ip>:9443
+https://192.168.1.5:9443
 
 ```
 ![Login dashboard](../screenshots/ubuntu/waf_login.png)
