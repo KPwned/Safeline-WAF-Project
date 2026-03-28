@@ -1,8 +1,8 @@
-# 🔐 SafeLine WAF Project
+# SafeLine WAF Project
 
-![WAF Dashboard](../screenshots/ubuntu/statistic_fresh.png)
+![SafeLine Statistics](screenshots/ubuntu/statistic_fresh.png)
 
-## 📌 Overview
+## Overview
 This project demonstrates the installation, configuration, and testing of SafeLine Web Application Firewall (WAF) to protect web applications from common attacks.
 
 The project includes:
@@ -12,9 +12,11 @@ The project includes:
 - IP blocking
 - Attack simulation and testing
 
+
+
 ---
 
-## 🎯 Objectives
+## Objectives
 - Understand WAF concepts
 - Deploy SafeLine WAF
 - Protect a vulnerable web application (DVWA)
@@ -22,7 +24,7 @@ The project includes:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - SafeLine WAF
 - Docker
 - DVWA (Damn Vulnerable Web Application)
@@ -31,19 +33,19 @@ The project includes:
 - Make sure that both attacker machine and waf hosted machine should be in bridge network adopter
 ---
 
-## ⚙️ Installation
+## Installation
 👉 [Click here](installation/installation-guide.md)
 
 ---
 
-## 🔧 Configuration
+## Configuration
 - [Add Application](configuration/add-application.md)
 - [Custom Rules](configuration/custom-rules.md)
 - [Block IP](configuration/block-ip.md)
 
 ---
 
-## 🧪 Lab Testing
+## Lab Testing
 - [Attack Simulation](lab-tests/attack-simulation.md)
 
 
@@ -54,7 +56,7 @@ All screenshots are available in the `/screenshots` folder.
 
 ---
 
-## 📊 Key Features Implemented
+## Key Features Implemented
 ✔ Application protection  
 ✔ Custom rule creation  
 ✔ IP blocking  
@@ -63,12 +65,12 @@ All screenshots are available in the `/screenshots` folder.
 
 ---
 
-## 🧠 Conclusion
+## Conclusion
 SafeLine WAF effectively protects web applications from common attacks like SQL Injection, XSS, and brute force attempts.
 
 ---
 
-## 👨‍💻 Author
+## Author
 **Bhuvan KP**
 Cybersecurity Enthusiast
 
